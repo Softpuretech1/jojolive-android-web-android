@@ -1,0 +1,35 @@
+[[redirects]]
+  from = "/ws-img.chametw.com/*"
+  to = "https://ws-img.chametw.com/:splat"
+  status = 200
+  force = true
+  headers = {
+    X-Forwarded-Host = "ws-img.chametw.com",
+    Accept = "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+    Accept-Language = "en-US,en;q=0.9,hi;q=0.8,pt;q=0.7",
+    Cache-Control = "no-cache",
+    Connection = "keep-alive",
+    Pragma = "no-cache",
+    Sec-Fetch-Dest = "image",
+    Sec-Fetch-Mode = "no-cors",
+    Sec-Fetch-Site = "cross-site",
+    Sec-Fetch-Storage-Access = "active",
+    User-Agent = "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko)",
+    Origin = "https://www.chametw.com",
+    Referer = "https://www.chametw.com/"
+  }
+
+[[redirects]]
+  from = "/api.chametw.com/*"
+  to = "https://api.chametw.com/:splat"
+  status = 200
+  force = true
+  headers = {
+    X-Forwarded-Host = "api.chametw.com",
+    Accept = "application/json",
+    Content-Type = "application/json",
+    Origin = "https://www.chametw.com",
+    Referer = "https://www.chametw.com/",
+    User-Agent = "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko)",
+    Access-Control-Allow-Origin = "*"
+  }
